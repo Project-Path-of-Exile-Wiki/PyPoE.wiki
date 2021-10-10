@@ -242,3 +242,6 @@ You should be good to go.
 
 ### Note
 Other errors might show up if other related data changes.
+
+***
+Credits: [snosme - dat viewer](https://snosme.github.io/poe-dat-viewer/)
