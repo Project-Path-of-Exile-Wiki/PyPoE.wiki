@@ -49,3 +49,7 @@ After setting the folder locations, run
 `pypoe_exporter setup perform`
 
 And then the pypoe exporter should be ready to go
+
+
+***
+_Credit [@markliu06](https://github.com/markliu06/)_
