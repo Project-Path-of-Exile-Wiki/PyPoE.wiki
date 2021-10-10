@@ -238,3 +238,7 @@ And according to the dat viewer, there are 8 bytes of unidentified data at the e
     ),
 ```
 
+You should be good to go.
+
+### Note
+Other errors might show up if other related data changes.
