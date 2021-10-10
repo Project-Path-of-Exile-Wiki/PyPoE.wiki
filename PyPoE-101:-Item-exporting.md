@@ -83,3 +83,7 @@ make sure you checked the naming convention before adding new entry
 in wiki, `_` cannot be used in the page name, so that it is automatically wrapped to `~`.
 
 two underscore , and three and four are parsed differently
+
+
+***
+_Credit [@markliu06](https://github.com/markliu06/)_
