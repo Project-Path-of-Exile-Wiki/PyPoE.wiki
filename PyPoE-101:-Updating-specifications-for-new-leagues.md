@@ -243,5 +243,7 @@ You should be good to go.
 ### Note
 Other errors might show up if other related data changes.
 
+Keep in mind that new columns might be added in between existing ones or old ones removed. They need to be in order and casted correctly. 
+
 ***
 Credits: [snosme - dat viewer](https://snosme.github.io/poe-dat-viewer/)
