@@ -41,6 +41,7 @@ however, the ui part is under rework since Path of Exile 3.11 so that you may no
 This pypoe fork does not requires specific version of pyside2 package. You may be edit the setup.py to skip it for other fork (and OmegaK2's version)
 
 For image exporting, PyPoE expects the [process-image utility](https://github.com/zao/poe-utils/releases) to be callable.
+For map icon exporting, you will need to have magick installed such that the `convert` and `composite` commands function.
 
 # Setup
 
