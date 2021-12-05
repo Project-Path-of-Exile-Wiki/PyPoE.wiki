@@ -16,6 +16,12 @@ in your console of your choice (Windows Terminal, etc)
 
 to download so that you can use git again to pull the file from the web again if there is any update.
 
+Note that this repository has specific branch for the release, so that the aforementioned git command need to be matching the right branch you needed
+
+
+***
+ 
+
 Before installation, you need Python. You can download the latest Python 3.X here: https://www.python.org/
 
 The least Python 3.11 is not tested, but pypoe works with 3.9 and probably older Python versions
