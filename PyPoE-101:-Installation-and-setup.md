@@ -24,7 +24,7 @@ Note that this repository has specific branch for the release, so that the afore
 
 Before installation, you need Python. You can download the latest Python 3.X here: https://www.python.org/
 
-The least Python 3.11 is not tested, but pypoe works with 3.9 and probably older Python versions
+The latest Python 3.11 is not tested, but pypoe works with 3.9 and probably older Python versions
 
 # Installation
 
