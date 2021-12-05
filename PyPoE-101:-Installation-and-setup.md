@@ -16,7 +16,7 @@ in your console of your choice (Windows Terminal, etc)
 
 to download so that you can use git again to pull the file from the web again if there is any update.
 
-Note that this repository has specific branch for the release, so that the aforementioned git command need to be matching the right branch you needed
+Note that this repository has specific branch for the release, so that the you need to use git command to switch to right branch you needed
 
 
 ***
