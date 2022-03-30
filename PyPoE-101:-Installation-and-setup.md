@@ -28,26 +28,39 @@ The latest Python 3.11 is not tested, but pypoe works with 3.9 and probably olde
 
 # Installation
 
-After you have placed the pypoe in the folder you want, navigate to the folder that contains setup.py, or using the command right after the above git command
+After you have placed the pypoe in the folder you want, navigate to the folder that contains setup.py, or use this command right after the above git command
 
 `cd pypoe`
 
-and then type
+You should then create a [python virtual environment](https://docs.python.org/3/library/venv.html) (venv) to install PyPoE in and to later run it from. To do this, creating a venv in the current directory run
 
-`pip install -e`
+`python3 -m venv .`
 
-alternatively
+and then activate it with 
+
+`./scripts/activate`
+
+Now install PyPoE. We recommend doing the full install via
 
 `pip install -e .[full]`
 
-You can choose to run the command as admin or normal user, in which as admin the setup script will place file inside root, such as C:\Program Files\Python39\Scripts
+but
 
-however, the ui part is under rework since Path of Exile 3.11 so that you may not need it.
+`pip install -e`
+
+is another option.
+
+
+If you're not using a venv, you can choose to run the command as admin or normal user, in which as admin the setup script will place file inside root, such as C:\Program Files\Python39\Scripts
+
+The ui part is under rework since Path of Exile 3.11 so that you may not need it.
 
 This pypoe fork does not requires specific version of pyside2 package. You may be edit the setup.py to skip it for other fork (and OmegaK2's version)
 
-For image exporting, PyPoE expects the [process-image utility](https://github.com/zao/poe-utils/releases) to be callable.
-For map icon exporting, you will need to have magick installed such that the `convert` and `composite` commands function.
+For image exporting, PyPoE expects the [process-image utility](https://github.com/zao/poe-utils/releases) to be callable.  
+For map icon exporting, you will need to have magick installed such that the `convert` and `composite` commands function.  
+For general ggpk processing, it expects libooz.dll to be in the path, but ooz.exe will also work (and generate a ton of extra output). You can try to compile these yourself from the [source](https://github.com/zao/ooz) or ask for help getting these.  
+If you created a venv, you can place the executables in the `scripts` folder and you should be set.
 
 # Setup
 
