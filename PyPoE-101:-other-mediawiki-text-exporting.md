@@ -78,6 +78,14 @@ In theory it can also be used in monster skill, but the data may be not make any
 
 For bot export, there is a file "somewhere" in the game to have a full list of skill granted by item
 
+
+## Monsters
+
+`pypoe_exporter wiki monster rowid 1 10000 --write`
+
+It can use other parameter other than rowid , but to cover all balance changes, use rowid
+
+
 ## Warbands
 to be documented
 
