@@ -37,9 +37,9 @@ and then activate it with
 
 After you have created the venv, in your terminal, navigate to the folder that contains setup.py. It should be in the `PyPoE` that was created upon cloning the repository.
 
-Now install PyPoE. We recommend doing the full install via
+Now install PyPoE. We recommend doing the full install of the command line interface via
 
-`pip install -e .[full]`
+`pip install -e .[cli-full]`
 
 but
 
