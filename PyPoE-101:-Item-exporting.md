@@ -1,6 +1,5 @@
 # Preparation
-Ensure you have checked out the `patches` branch. This branch contains the most up-to-date file specs contained in this repo.  
-You can look around the outstanding pull requests as well, as some of those may have even more updated file specs.
+Ensure you have checked out the `dev` branch. This branch contains the most up-to-date file specs contained in this repo.
 
 # Exporting 
 A sample item export command looks like this
@@ -39,7 +38,7 @@ All maps after War for the Atlas use the same internal meta data id. It is coded
 
 `pypoe_exporter wiki items maps map series Expedition --write`
 
-## Footnotes
+## Notes
 item with same name
 Item with same name can be disambiguated by editing `PyPoE/cli/exporter/wiki/parsers/item.py`
 
@@ -49,33 +48,3 @@ make sure you checked the naming convention before adding new entry
 in wiki, `_` cannot be used in the page name, so that it is automatically wrapped to `~`.
 
 two underscore , and three and four are parsed differently
-
-# Updating the Wiki with a Bot
-
-PyPoE supports exporting to wiki directly.
-
-To do this, you need a bot account to mark all automated edits as performed by a bot so readers can identify and filter out these bulk edits. You should create a new account with a name that have the word bot and the username of the main account, and ask wiki admin to mark it as bot user group.
-
-You can generate bot password in your POE special page BotPasswords. Such as https://www.poewiki.net/wiki/Special:BotPasswords.
-
-You can just select the rights you need, such as high volume edit and then create. Or specify an ip range for more security. Or you can just allow the bot to run in any ip, but after you have used the bot, delete the bot password.
-
-### For bot exporting
-
-The command is
-
-`pypoe_exporter wiki items item name "Celestial Necrolord Gloves" -w -w-u (username) -w-p (username)@thebotpassword -w-msg helloworld`
-
-In which `-w` (or `--wiki` ) is exporting to the wiki
-
-`-w-u` is the username of the bot account in the wiki
-
-`-w-p` is the place you type password, but in username@password format
-
-`-w-msg` is the place to specify optional msg in the wiki edit summary, after the automatically filled text . Specify the game version for this update for example (don't type helloworld in the real edit)
-
-There are more command . You can view the hander.py in `C:\(you pypoe installation)\cli\exporter\wiki\handler.py`
-
-
-***
-_Credit [@markliu06](https://github.com/markliu06/)_
